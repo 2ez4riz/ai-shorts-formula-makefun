@@ -1,6 +1,6 @@
 """Best AI Shorts Formula — Lock Hook, Caption & Retention.
 
-Writes the formula (278 chars, within the 1-280 char gate) to
+Writes the formula (280 chars, within the 1-280 char gate) to
 /output/entry.txt. The text is a fixed, authored constant: a dense,
 repeatable formula built from real production rules (3 Shorts/day,
 720x1280 24fps, -14 LUFS, kinetic word-by-word captions, static camera,
@@ -13,7 +13,7 @@ import os
 ENTRY = (
     '0-2s alarm 6:00, balance +$; VO "I slept-my AI farmed all night?" '
     "Loop: lose it? CAP word-by-word JakartaSans, mid 60%, keywords "
-    "big+blue. 3-12: 2:00,3:30,5:00 1 line ea; 13s re-hook: 1 fail; "
+    "big+blue. 3-12: 2:00,3:30,5:00 1 line each; 13s re-hook: 1 fail; "
     "21s re-hook: balance now; 28-30: next Q loop 0s. CapCut+11Labs "
     "720x1280 24fps -14LUFS."
 )
